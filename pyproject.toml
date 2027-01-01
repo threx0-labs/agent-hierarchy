@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-hierarchy-layer0"
+version = "0.1.0"
+description = "Layer 0: deterministic policy kernel for coding agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+layer0 = "layer0.cli:main"
+
+[tool.setuptools]
+packages = ["layer0", "layer0.adapters"]
